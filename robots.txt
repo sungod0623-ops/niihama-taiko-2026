@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sungod0623-ops.github.io/niihama-taiko-2026/sitemap.xml
